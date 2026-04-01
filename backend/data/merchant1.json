@@ -1,0 +1,32 @@
+[
+  {
+    "id": "m1-001",
+    "name": "Classic White Shirt",
+    "price": 29.99,
+    "merchant": "FashionHub",
+    "imageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop",
+    "rating": 4.2,
+    "offers": "10% off on first order",
+    "tag": "Budget"
+  },
+  {
+    "id": "m1-002",
+    "name": "Blue Denim Shirt",
+    "price": 39.99,
+    "merchant": "FashionHub",
+    "imageUrl": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=300&h=300&fit=crop",
+    "rating": 4.5,
+    "offers": "Free shipping above $50",
+    "tag": "Top Rated"
+  },
+  {
+    "id": "m1-003",
+    "name": "Flannel Plaid Shirt",
+    "price": 34.99,
+    "merchant": "FashionHub",
+    "imageUrl": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=300&h=300&fit=crop",
+    "rating": 4.0,
+    "offers": "Buy 2 get 1 free",
+    "tag": "Best Value"
+  }
+]

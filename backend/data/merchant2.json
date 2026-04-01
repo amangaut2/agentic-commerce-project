@@ -1,0 +1,32 @@
+[
+  {
+    "id": "m2-001",
+    "name": "Oxford Button-Down Shirt",
+    "price": 49.99,
+    "merchant": "StyleCo",
+    "imageUrl": "https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?w=300&h=300&fit=crop",
+    "rating": 4.6,
+    "offers": "5% cashback with Synchrony",
+    "tag": "Top Rated"
+  },
+  {
+    "id": "m2-002",
+    "name": "Linen Summer Shirt",
+    "price": 44.99,
+    "merchant": "StyleCo",
+    "imageUrl": "https://images.unsplash.com/photo-1622470953794-aa9c70b0fb9d?w=300&h=300&fit=crop",
+    "rating": 4.3,
+    "offers": "Free returns within 30 days",
+    "tag": "Best Value"
+  },
+  {
+    "id": "m2-003",
+    "name": "Slim Fit Dress Shirt",
+    "price": 54.99,
+    "merchant": "StyleCo",
+    "imageUrl": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=300&h=300&fit=crop",
+    "rating": 4.7,
+    "offers": "EMI available from $10/month",
+    "tag": "Top Rated"
+  }
+]

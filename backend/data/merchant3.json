@@ -1,0 +1,32 @@
+[
+  {
+    "id": "m3-001",
+    "name": "Graphic Tee Shirt",
+    "price": 19.99,
+    "merchant": "UrbanWear",
+    "imageUrl": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=300&h=300&fit=crop",
+    "rating": 3.9,
+    "offers": "Flat $5 off on orders above $30",
+    "tag": "Budget"
+  },
+  {
+    "id": "m3-002",
+    "name": "Polo Shirt",
+    "price": 32.99,
+    "merchant": "UrbanWear",
+    "imageUrl": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=300&h=300&fit=crop",
+    "rating": 4.1,
+    "offers": "10% off on 2+ items",
+    "tag": "Best Value"
+  },
+  {
+    "id": "m3-003",
+    "name": "Henley Shirt",
+    "price": 27.99,
+    "merchant": "UrbanWear",
+    "imageUrl": "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=300&h=300&fit=crop",
+    "rating": 4.0,
+    "offers": "Free shipping on all orders",
+    "tag": "Budget"
+  }
+]

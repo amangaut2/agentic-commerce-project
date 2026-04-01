@@ -1,0 +1,32 @@
+[
+  {
+    "id": "m4-001",
+    "name": "Hawaiian Aloha Shirt",
+    "price": 36.99,
+    "merchant": "TropicThreads",
+    "imageUrl": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=300&h=300&fit=crop",
+    "rating": 4.2,
+    "offers": "Summer sale: 15% off",
+    "tag": "Best Value"
+  },
+  {
+    "id": "m4-002",
+    "name": "Chambray Work Shirt",
+    "price": 42.99,
+    "merchant": "TropicThreads",
+    "imageUrl": "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=300&h=300&fit=crop",
+    "rating": 4.4,
+    "offers": "5% cashback with Synchrony",
+    "tag": "Top Rated"
+  },
+  {
+    "id": "m4-003",
+    "name": "Oversized Casual Shirt",
+    "price": 31.99,
+    "merchant": "TropicThreads",
+    "imageUrl": "https://images.unsplash.com/photo-1520975922284-9f5d5f6c3dcb?w=300&h=300&fit=crop",
+    "rating": 4.1,
+    "offers": "Buy 2 get 1 free",
+    "tag": "Budget"
+  }
+]
